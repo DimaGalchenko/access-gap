@@ -6,7 +6,7 @@ Individual project for Python Programming for AI tasks at SET University
 
 ## Current stage
 
-Data loading and park cleaning
+Data loading and park and subway cleaning
 The notebook includes saved outputs and four tests
 Other datasets and analysis will be added next
 
@@ -64,3 +64,20 @@ Large positive areas remain as supplied and are not treated as verified values
 No external reference or inferred replacement is used
 
 Four tests cover text cleaning and number parsing and finite positive areas and coordinate ranges
+
+## Subway cleaning
+
+- Trim outer spaces in text columns and mark empty strings as missing
+- Keep borough and route and service codes unchanged
+- Remove only fully duplicate records
+- Parse coordinates as numbers
+- Exclude missing coordinates and values outside the global latitude and longitude ranges
+- Keep repeated station IDs because they can represent different stops or lines
+- Keep all services including SIR at this stage
+
+The supplied file has 496 rows and no exact duplicates or missing values
+All coordinates pass the global range checks so all 496 rows remain
+These checks do not prove a stop is in NYC
+Reversed coordinates can still pass both ranges and are not automatically swapped
+No geographic repair or service selection is made during cleaning
+The loop in clean_subway_text visits columns rather than rows
