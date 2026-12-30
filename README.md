@@ -8,7 +8,7 @@ Individual project for Python Programming for AI tasks at SET University
 
 Data cleaning and nearest facility distances and access gap index and EDA
 The notebook includes saved outputs and five tests
-Mapping and sensitivity analysis will be added next
+Sensitivity analysis is included and mapping will be added next
 
 ## Run
 
@@ -188,3 +188,28 @@ The observed distance correlation is 0.18 and 48 of 173 populated areas exceed b
 Area 11234 ranks fifth with 95666 residents and distances of 3.91 km to subway and 0.57 km to park
 This illustrates compensation between factors even with a geometric mean
 The current top five are preliminary until sensitivity analysis is completed
+
+## Sensitivity
+
+All scenarios are configured in PARAMS and change one choice at a time
+Weights are equal or doubled for one factor while the park minimum stays at 5 acres
+A relative weight of 2 against 1 and 1 means exponents of 0.5 and 0.25 and 0.25
+It does not mean doubling the final score
+
+Park minimums of 1 and 5 and 10 acres keep the baseline weights
+Nearest park distances are recalculated using each eligible park set
+Subway distances and population stay unchanged
+Normalization uses each scenario maximum so compare ranks rather than absolute scores
+
+The tables show top five ZIP areas in rank order and how many baseline areas remain
+A retained count of five does not guarantee the same order
+Scenario loops do not loop over data rows and distance calculations remain vectorized
+The scenarios are illustrative analytical choices rather than official access standards
+These checks assess parameter sensitivity rather than validate the underlying data
+Results are saved in output/sensitivity_weights.csv and output/sensitivity_parks.csv
+
+Doubling the park weight retains three of the five baseline areas
+Doubling either other weight retains four
+The 1 acre minimum retains four and the 10 acre minimum preserves all five in the same order
+Areas 11434 and 11413 appear in every tested top five
+These results suggest partial stability rather than one uniquely correct top five
