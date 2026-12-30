@@ -227,7 +227,11 @@ Layer controls toggle the centres and each destination group with its direct lin
 Dashed connections are not walking routes and points are not boundaries or entrances
 Marker size does not represent park size or population
 
-Only course data enters the analysis and OpenStreetMap provides visual background tiles
+Only course data enters the analysis and USGS The National Map provides visual background tiles
 No external boundaries or replacement coordinates are added
 The five entry loop only renders map elements and does not calculate distances or rankings
 [Folium documentation](https://python-visualization.github.io/folium/v0.20.0/)
+
+The background uses the public USGS Topo service instead of the OSM tile server that returned 403
+The tile URL is configured in PARAMS and USGS attribution remains visible
+[USGS map service terms](https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map)
