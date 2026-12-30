@@ -47,21 +47,20 @@ The implementation will be reviewed step by step and AI assistance will be docum
 
 Only the supplied course files are used
 The original parks table is kept unchanged
-Small functions clean names and areas and coordinates
 
-- Remove exact duplicate rows
-- Trim text whitespace and treat empty strings as missing
+- Remove duplicate records after trimming text
+- Trim text whitespace and treat empty borough strings as missing
 - Keep borough codes unchanged and leave missing boroughs missing
 - Parse area and coordinates as numbers
-- Mark missing or nonpositive areas as unknown
-- Mark areas above PARAMS["max_park_acres"] as unknown
-- Exclude records without known area or usable coordinates from distance calculations
+- Mark nonnumeric or nonfinite or nonpositive areas as unknown
+- Keep all finite positive areas without an upper limit
+- Accept latitude from -90 to 90 and longitude from -180 to 180
+- Exclude records without usable coordinates or positive finite area from calculations
 - Keep missing addresses because coordinates are available
 
-The area limit is 3000 acres
-The supplied file has a gap between 2771.747 and 4046.9 acres
-This threshold is a screening assumption rather than a verified correction
-No external reference or guessed unit conversion is used
-Excluding uncertain parks can overstate distances and will need to be noted in the results
+These are format and domain checks only
+They do not confirm a location is in NYC or that the supplied area uses the correct units
+Large positive areas remain as supplied and are not treated as verified values
+No external reference or inferred replacement is used
 
-Four tests check names and numeric areas and suspicious areas and coordinates
+Four tests cover text cleaning and number parsing and finite positive areas and coordinate ranges
