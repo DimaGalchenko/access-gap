@@ -50,7 +50,8 @@ The original parks table is kept unchanged
 Small functions clean names and areas and coordinates
 
 - Remove exact duplicate rows
-- Recover missing boroughs from park ID prefixes
+- Trim text whitespace and treat empty strings as missing
+- Keep borough codes unchanged and leave missing boroughs missing
 - Parse area and coordinates as numbers
 - Mark missing or nonpositive areas as unknown
 - Mark areas above PARAMS["max_park_acres"] as unknown
