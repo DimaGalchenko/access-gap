@@ -173,20 +173,19 @@ Five test groups cover cleaning and distances and the index
    Distance correlation is 0.18 and 48 of 173 populated areas exceed both sample medians
    The association is weak and the medians are descriptive rather than access standards
 
-2. How much population is in areas whose centres are over 1 km from services?
-   output/population_by_access.png compares four nonoverlapping groups
-   Groups describe neither service or subway only or park only or both beyond the threshold
-   20 areas with 779484 residents have centres beyond 1 km from both services
-   This represents 9.4 percent of the included population
-   Subway totals are 1934505 residents across 53 areas and park totals are 2295852 across 44 areas
-   Counts and population totals are saved in output/eda_population_groups.csv
+2. Are more populated areas farther from both services?
+   output/population_remoteness.png compares population with the minimum of scaled distances
+   Remoteness excludes population unlike the final index so the association is not built into the formula
+   Across 173 areas Pearson correlation is -0.22 indicating a weak negative association
+   The data do not show more populated areas generally having higher remoteness
+   Values are saved in output/population_remoteness.csv
 
 Both questions use all 173 areas with known positive population rather than just the selected five
 Four areas with unknown population and one zero population area are excluded
 Park distances use the baseline minimum of 5 acres
-The exploratory 1 km threshold is in PARAMS and does not alter selection or cleaning
-The subway and park totals overlap so they must not be added together
-Area totals are not counts of residents whose actual homes lie beyond the threshold
+The second question uses no distance threshold
+Population is an area total rather than population density
+Correlation describes association rather than cause
 Source coordinate and park area limitations apply to both charts
 
 ## Sensitivity
