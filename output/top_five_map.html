@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_7326ad81bb81810c17031d8b4da85164 {
+                #map_eab029cb9c5391e0e9fd6f27d84d7aff {
                     position: relative;
                     width: 100.0%;
                     height: 600.0px;
@@ -67,21 +67,21 @@ padding:12px;border:1px solid #bbb;border-radius:6px;font:13px/1.6 sans-serif}
 <span style="color:#3277a8">●</span> Nearest subway<br>
 <span style="color:#39875c">●</span> Nearest eligible park<br>
 Dashed lines are direct connections<br>
-Top 20 remote then top 5 population<br>
+Index = min distance factor times population factor<br>
 Parks from 5 acres<br>
 Click a numbered marker for selection factors<br>
 Small markers do not show park size<br>
 Source coordinates and areas remain unverified
 </div>
     
-            <div class="folium-map" id="map_7326ad81bb81810c17031d8b4da85164" ></div>
+            <div class="folium-map" id="map_eab029cb9c5391e0e9fd6f27d84d7aff" ></div>
         
 </body>
 <script>
     
     
-            var map_7326ad81bb81810c17031d8b4da85164 = L.map(
-                "map_7326ad81bb81810c17031d8b4da85164",
+            var map_eab029cb9c5391e0e9fd6f27d84d7aff = L.map(
+                "map_eab029cb9c5391e0e9fd6f27d84d7aff",
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -93,13 +93,13 @@ Source coordinates and areas remain unverified
 
                 }
             );
-            L.control.scale().addTo(map_7326ad81bb81810c17031d8b4da85164);
+            L.control.scale().addTo(map_eab029cb9c5391e0e9fd6f27d84d7aff);
 
             
 
         
     
-            var tile_layer_beeda7d8ffe4fe7335014913fe7b6bd6 = L.tileLayer(
+            var tile_layer_82fbc5573729156b50b54326f16a7304 = L.tileLayer(
                 "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -116,48 +116,48 @@ Source coordinates and areas remain unverified
             );
         
     
-            tile_layer_beeda7d8ffe4fe7335014913fe7b6bd6.addTo(map_7326ad81bb81810c17031d8b4da85164);
+            tile_layer_82fbc5573729156b50b54326f16a7304.addTo(map_eab029cb9c5391e0e9fd6f27d84d7aff);
         
     
-            var feature_group_27b9a1d67b5ce9dd499a06333c7a8e64 = L.featureGroup(
+            var feature_group_36ab930bc0bbc9688598fec061ae15ff = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_8009dec5beee7017d620880f2e7eeee6 = L.marker(
-                [40.599329, -74.166465],
+            var marker_6cc27e4d6cd80074e273c0642f9ed204 = L.marker(
+                [40.656864, -73.783385],
                 {
 }
-            ).addTo(feature_group_27b9a1d67b5ce9dd499a06333c7a8e64);
+            ).addTo(feature_group_36ab930bc0bbc9688598fec061ae15ff);
         
     
-            var div_icon_3b4b1290723a9977b37263bf444baf89 = L.divIcon({
+            var div_icon_8c232d293356a973e1f4bb45f450887a = L.divIcon({
   "html": "\u003cdiv class=\"area-rank\"\u003e1\u003c/div\u003e",
   "className": "empty",
 });
         
     
-        var popup_77a16060bfa6c0e7eaa82bd450892ad0 = L.popup({
+        var popup_a8db167e301e3cbd7421c5039b135fa7 = L.popup({
   "maxWidth": 310,
 });
 
         
             
-                var html_53d9da01522122f7366ae071e7e249ea = $(`<div id="html_53d9da01522122f7366ae071e7e249ea" style="width: 100.0%; height: 100.0%;">     <b>Rank 1 | ZIP 10314</b><br>     Population 90761<br>     Index 0.807<br><br>     Subway New Dorp<br>     Distance 5.06 km<br>     Park Willowbrook Park<br>     Distance 0.82 km | Area 214.95 acres<br><br>     <b>Why selected</b><br>     Remoteness rank 14 of 20 candidates<br>     Subway factor 0.653<br>     Park factor 0.226<br>     Remoteness is their minimum 0.226<br>     Then selected by population within the candidate pool     </div>`)[0];
-                popup_77a16060bfa6c0e7eaa82bd450892ad0.setContent(html_53d9da01522122f7366ae071e7e249ea);
+                var html_f3e08ef40ea26eabc09c08eccef7768e = $(`<div id="html_f3e08ef40ea26eabc09c08eccef7768e" style="width: 100.0%; height: 100.0%;">     <b>Rank 1 | ZIP 11434</b><br>     Population 65989<br>     Index 0.195<br><br>     Subway Howard Beach-JFK Airport<br>     Distance 3.98 km<br>     Park Belt Parkway<br>     Distance 1.20 km | Area 202.65 acres<br><br>     <b>Why selected</b><br>     Subway factor 0.514<br>     Park factor 0.333<br>     Remoteness is their minimum 0.333<br>     Population factor 0.587<br>     Index = minimum distance factor times population factor     </div>`)[0];
+                popup_a8db167e301e3cbd7421c5039b135fa7.setContent(html_f3e08ef40ea26eabc09c08eccef7768e);
             
         
 
-        marker_8009dec5beee7017d620880f2e7eeee6.bindPopup(popup_77a16060bfa6c0e7eaa82bd450892ad0)
+        marker_6cc27e4d6cd80074e273c0642f9ed204.bindPopup(popup_a8db167e301e3cbd7421c5039b135fa7)
         ;
 
         
     
     
-            marker_8009dec5beee7017d620880f2e7eeee6.bindTooltip(
+            marker_6cc27e4d6cd80074e273c0642f9ed204.bindTooltip(
                 `<div>
-                     Rank 1 | ZIP 10314
+                     Rank 1 | ZIP 11434
                  </div>`,
                 {
   "sticky": true,
@@ -165,42 +165,42 @@ Source coordinates and areas remain unverified
             );
         
     
-                marker_8009dec5beee7017d620880f2e7eeee6.setIcon(div_icon_3b4b1290723a9977b37263bf444baf89);
+                marker_6cc27e4d6cd80074e273c0642f9ed204.setIcon(div_icon_8c232d293356a973e1f4bb45f450887a);
             
     
-            var marker_747fcb5d32a73d916b2583593eef0884 = L.marker(
-                [40.656864, -73.783385],
+            var marker_221a1c8b76ea8016902812d108794ee8 = L.marker(
+                [40.599329, -74.166465],
                 {
 }
-            ).addTo(feature_group_27b9a1d67b5ce9dd499a06333c7a8e64);
+            ).addTo(feature_group_36ab930bc0bbc9688598fec061ae15ff);
         
     
-            var div_icon_9dff6602c3f0a0f765466d3fc5ba1d8c = L.divIcon({
+            var div_icon_16560046ba4498d79fbecd2d0d8393af = L.divIcon({
   "html": "\u003cdiv class=\"area-rank\"\u003e2\u003c/div\u003e",
   "className": "empty",
 });
         
     
-        var popup_58c7a1e5e371a55018a6ecc0e420c849 = L.popup({
+        var popup_01af297ec1c030da81d75153bdb9d001 = L.popup({
   "maxWidth": 310,
 });
 
         
             
-                var html_1979566da41070b6dcefb38579a5ba4b = $(`<div id="html_1979566da41070b6dcefb38579a5ba4b" style="width: 100.0%; height: 100.0%;">     <b>Rank 2 | ZIP 11434</b><br>     Population 65989<br>     Index 0.587<br><br>     Subway Howard Beach-JFK Airport<br>     Distance 3.98 km<br>     Park Belt Parkway<br>     Distance 1.20 km | Area 202.65 acres<br><br>     <b>Why selected</b><br>     Remoteness rank 6 of 20 candidates<br>     Subway factor 0.514<br>     Park factor 0.333<br>     Remoteness is their minimum 0.333<br>     Then selected by population within the candidate pool     </div>`)[0];
-                popup_58c7a1e5e371a55018a6ecc0e420c849.setContent(html_1979566da41070b6dcefb38579a5ba4b);
+                var html_1af07e6bef5a0408ee0e99a896224e70 = $(`<div id="html_1af07e6bef5a0408ee0e99a896224e70" style="width: 100.0%; height: 100.0%;">     <b>Rank 2 | ZIP 10314</b><br>     Population 90761<br>     Index 0.183<br><br>     Subway New Dorp<br>     Distance 5.06 km<br>     Park Willowbrook Park<br>     Distance 0.82 km | Area 214.95 acres<br><br>     <b>Why selected</b><br>     Subway factor 0.653<br>     Park factor 0.226<br>     Remoteness is their minimum 0.226<br>     Population factor 0.807<br>     Index = minimum distance factor times population factor     </div>`)[0];
+                popup_01af297ec1c030da81d75153bdb9d001.setContent(html_1af07e6bef5a0408ee0e99a896224e70);
             
         
 
-        marker_747fcb5d32a73d916b2583593eef0884.bindPopup(popup_58c7a1e5e371a55018a6ecc0e420c849)
+        marker_221a1c8b76ea8016902812d108794ee8.bindPopup(popup_01af297ec1c030da81d75153bdb9d001)
         ;
 
         
     
     
-            marker_747fcb5d32a73d916b2583593eef0884.bindTooltip(
+            marker_221a1c8b76ea8016902812d108794ee8.bindTooltip(
                 `<div>
-                     Rank 2 | ZIP 11434
+                     Rank 2 | ZIP 10314
                  </div>`,
                 {
   "sticky": true,
@@ -208,42 +208,42 @@ Source coordinates and areas remain unverified
             );
         
     
-                marker_747fcb5d32a73d916b2583593eef0884.setIcon(div_icon_9dff6602c3f0a0f765466d3fc5ba1d8c);
+                marker_221a1c8b76ea8016902812d108794ee8.setIcon(div_icon_16560046ba4498d79fbecd2d0d8393af);
             
     
-            var marker_d7620d35d4d79438fdacf546bbe0cde3 = L.marker(
-                [40.818134, -73.858713],
+            var marker_6ea05024e30f7401c01f0524df1b53a1 = L.marker(
+                [40.713969, -73.733316],
                 {
 }
-            ).addTo(feature_group_27b9a1d67b5ce9dd499a06333c7a8e64);
+            ).addTo(feature_group_36ab930bc0bbc9688598fec061ae15ff);
         
     
-            var div_icon_85af51a0d3a27cb9faeb4f9ee102ead9 = L.divIcon({
+            var div_icon_b877ce0603d1c5f16a2e3de77761f075 = L.divIcon({
   "html": "\u003cdiv class=\"area-rank\"\u003e3\u003c/div\u003e",
   "className": "empty",
 });
         
     
-        var popup_ce365e12eb8e925466168607d756e84f = L.popup({
+        var popup_5468527025abd77286e1e3a30cdbddc0 = L.popup({
   "maxWidth": 310,
 });
 
         
             
-                var html_a03002041eb9de2095da7618ff6037df = $(`<div id="html_a03002041eb9de2095da7618ff6037df" style="width: 100.0%; height: 100.0%;">     <b>Rank 3 | ZIP 10473</b><br>     Population 59609<br>     Index 0.530<br><br>     Subway Parkchester<br>     Distance 1.69 km<br>     Park Pugsley Creek Park<br>     Distance 0.78 km | Area 68.02 acres<br><br>     <b>Why selected</b><br>     Remoteness rank 18 of 20 candidates<br>     Subway factor 0.218<br>     Park factor 0.215<br>     Remoteness is their minimum 0.215<br>     Then selected by population within the candidate pool     </div>`)[0];
-                popup_ce365e12eb8e925466168607d756e84f.setContent(html_a03002041eb9de2095da7618ff6037df);
+                var html_56f56841ad62a2d2eeda49d6e93556d1 = $(`<div id="html_56f56841ad62a2d2eeda49d6e93556d1" style="width: 100.0%; height: 100.0%;">     <b>Rank 3 | ZIP 11429</b><br>     Population 31780<br>     Index 0.155<br><br>     Subway Jamaica-179 St<br>     Distance 4.26 km<br>     Park Daniel M. O&#x27;Connell Playground<br>     Distance 2.61 km | Area 8267.70 acres<br><br>     <b>Why selected</b><br>     Subway factor 0.550<br>     Park factor 0.724<br>     Remoteness is their minimum 0.550<br>     Population factor 0.283<br>     Index = minimum distance factor times population factor     </div>`)[0];
+                popup_5468527025abd77286e1e3a30cdbddc0.setContent(html_56f56841ad62a2d2eeda49d6e93556d1);
             
         
 
-        marker_d7620d35d4d79438fdacf546bbe0cde3.bindPopup(popup_ce365e12eb8e925466168607d756e84f)
+        marker_6ea05024e30f7401c01f0524df1b53a1.bindPopup(popup_5468527025abd77286e1e3a30cdbddc0)
         ;
 
         
     
     
-            marker_d7620d35d4d79438fdacf546bbe0cde3.bindTooltip(
+            marker_6ea05024e30f7401c01f0524df1b53a1.bindTooltip(
                 `<div>
-                     Rank 3 | ZIP 10473
+                     Rank 3 | ZIP 11429
                  </div>`,
                 {
   "sticky": true,
@@ -251,42 +251,42 @@ Source coordinates and areas remain unverified
             );
         
     
-                marker_d7620d35d4d79438fdacf546bbe0cde3.setIcon(div_icon_85af51a0d3a27cb9faeb4f9ee102ead9);
+                marker_6ea05024e30f7401c01f0524df1b53a1.setIcon(div_icon_b877ce0603d1c5f16a2e3de77761f075);
             
     
-            var marker_6526e041b9e90f76dec760a417e819f7 = L.marker(
-                [40.739773, -73.794806],
+            var marker_0f6047083cbf744aba8681fbdc1e97d0 = L.marker(
+                [40.607019, -73.910741],
                 {
 }
-            ).addTo(feature_group_27b9a1d67b5ce9dd499a06333c7a8e64);
+            ).addTo(feature_group_36ab930bc0bbc9688598fec061ae15ff);
         
     
-            var div_icon_914dda7f9f072b0a245286e4e41ae933 = L.divIcon({
+            var div_icon_073f04ed157df11a259a1ae20e4823fb = L.divIcon({
   "html": "\u003cdiv class=\"area-rank\"\u003e4\u003c/div\u003e",
   "className": "empty",
 });
         
     
-        var popup_3fd348ff5a2d0bb0ab9ddd3e210de9c3 = L.popup({
+        var popup_8ccfa8a50a8cc2fb99c5da8d3d351f11 = L.popup({
   "maxWidth": 310,
 });
 
         
             
-                var html_24068c412312d8f0b3ee51a4379c9a51 = $(`<div id="html_24068c412312d8f0b3ee51a4379c9a51" style="width: 100.0%; height: 100.0%;">     <b>Rank 4 | ZIP 11365</b><br>     Population 44983<br>     Index 0.400<br><br>     Subway Jamaica-179 St<br>     Distance 3.16 km<br>     Park Fresh Meadows Park<br>     Distance 0.80 km | Area 4977.60 acres<br><br>     <b>Why selected</b><br>     Remoteness rank 17 of 20 candidates<br>     Subway factor 0.408<br>     Park factor 0.222<br>     Remoteness is their minimum 0.222<br>     Then selected by population within the candidate pool     </div>`)[0];
-                popup_3fd348ff5a2d0bb0ab9ddd3e210de9c3.setContent(html_24068c412312d8f0b3ee51a4379c9a51);
+                var html_4414fe9e9f184559d02be4cf1c7a5b48 = $(`<div id="html_4414fe9e9f184559d02be4cf1c7a5b48" style="width: 100.0%; height: 100.0%;">     <b>Rank 4 | ZIP 11234</b><br>     Population 95666<br>     Index 0.134<br><br>     Subway Avenue U<br>     Distance 3.91 km<br>     Park Lindower Park<br>     Distance 0.57 km | Area 6.70 acres<br><br>     <b>Why selected</b><br>     Subway factor 0.505<br>     Park factor 0.158<br>     Remoteness is their minimum 0.158<br>     Population factor 0.851<br>     Index = minimum distance factor times population factor     </div>`)[0];
+                popup_8ccfa8a50a8cc2fb99c5da8d3d351f11.setContent(html_4414fe9e9f184559d02be4cf1c7a5b48);
             
         
 
-        marker_6526e041b9e90f76dec760a417e819f7.bindPopup(popup_3fd348ff5a2d0bb0ab9ddd3e210de9c3)
+        marker_0f6047083cbf744aba8681fbdc1e97d0.bindPopup(popup_8ccfa8a50a8cc2fb99c5da8d3d351f11)
         ;
 
         
     
     
-            marker_6526e041b9e90f76dec760a417e819f7.bindTooltip(
+            marker_0f6047083cbf744aba8681fbdc1e97d0.bindTooltip(
                 `<div>
-                     Rank 4 | ZIP 11365
+                     Rank 4 | ZIP 11234
                  </div>`,
                 {
   "sticky": true,
@@ -294,40 +294,40 @@ Source coordinates and areas remain unverified
             );
         
     
-                marker_6526e041b9e90f76dec760a417e819f7.setIcon(div_icon_914dda7f9f072b0a245286e4e41ae933);
+                marker_0f6047083cbf744aba8681fbdc1e97d0.setIcon(div_icon_073f04ed157df11a259a1ae20e4823fb);
             
     
-            var marker_f9e2342bc29a6f387c0f265abd4b4400 = L.marker(
+            var marker_45648ea044d9d4ea3f3e4c9afdb2868c = L.marker(
                 [40.669742, -73.750838],
                 {
 }
-            ).addTo(feature_group_27b9a1d67b5ce9dd499a06333c7a8e64);
+            ).addTo(feature_group_36ab930bc0bbc9688598fec061ae15ff);
         
     
-            var div_icon_ae8be332d3948429a7721d7cd5faa259 = L.divIcon({
+            var div_icon_f5056dfa3dbc80b7c2e169ed8290122c = L.divIcon({
   "html": "\u003cdiv class=\"area-rank\"\u003e5\u003c/div\u003e",
   "className": "empty",
 });
         
     
-        var popup_bf40e8b2497dbef1e2be90d1ccdb3cad = L.popup({
+        var popup_ce76676f483a148827046ddf8438832f = L.popup({
   "maxWidth": 310,
 });
 
         
             
-                var html_3e4ba8dd31b36f5a46974e99a14fbbde = $(`<div id="html_3e4ba8dd31b36f5a46974e99a14fbbde" style="width: 100.0%; height: 100.0%;">     <b>Rank 5 | ZIP 11413</b><br>     Population 42443<br>     Index 0.378<br><br>     Subway Jamaica-179 St<br>     Distance 5.52 km<br>     Park Brookville Park<br>     Distance 1.22 km | Area 89.95 acres<br><br>     <b>Why selected</b><br>     Remoteness rank 4 of 20 candidates<br>     Subway factor 0.713<br>     Park factor 0.337<br>     Remoteness is their minimum 0.337<br>     Then selected by population within the candidate pool     </div>`)[0];
-                popup_bf40e8b2497dbef1e2be90d1ccdb3cad.setContent(html_3e4ba8dd31b36f5a46974e99a14fbbde);
+                var html_95319eaa0b73dcdf043c9711ae039c5f = $(`<div id="html_95319eaa0b73dcdf043c9711ae039c5f" style="width: 100.0%; height: 100.0%;">     <b>Rank 5 | ZIP 11413</b><br>     Population 42443<br>     Index 0.127<br><br>     Subway Jamaica-179 St<br>     Distance 5.52 km<br>     Park Brookville Park<br>     Distance 1.22 km | Area 89.95 acres<br><br>     <b>Why selected</b><br>     Subway factor 0.713<br>     Park factor 0.337<br>     Remoteness is their minimum 0.337<br>     Population factor 0.378<br>     Index = minimum distance factor times population factor     </div>`)[0];
+                popup_ce76676f483a148827046ddf8438832f.setContent(html_95319eaa0b73dcdf043c9711ae039c5f);
             
         
 
-        marker_f9e2342bc29a6f387c0f265abd4b4400.bindPopup(popup_bf40e8b2497dbef1e2be90d1ccdb3cad)
+        marker_45648ea044d9d4ea3f3e4c9afdb2868c.bindPopup(popup_ce76676f483a148827046ddf8438832f)
         ;
 
         
     
     
-            marker_f9e2342bc29a6f387c0f265abd4b4400.bindTooltip(
+            marker_45648ea044d9d4ea3f3e4c9afdb2868c.bindTooltip(
                 `<div>
                      Rank 5 | ZIP 11413
                  </div>`,
@@ -337,57 +337,25 @@ Source coordinates and areas remain unverified
             );
         
     
-                marker_f9e2342bc29a6f387c0f265abd4b4400.setIcon(div_icon_ae8be332d3948429a7721d7cd5faa259);
+                marker_45648ea044d9d4ea3f3e4c9afdb2868c.setIcon(div_icon_f5056dfa3dbc80b7c2e169ed8290122c);
             
     
-            feature_group_27b9a1d67b5ce9dd499a06333c7a8e64.addTo(map_7326ad81bb81810c17031d8b4da85164);
+            feature_group_36ab930bc0bbc9688598fec061ae15ff.addTo(map_eab029cb9c5391e0e9fd6f27d84d7aff);
         
     
-            var feature_group_e981c40d7040047102570783ff016004 = L.featureGroup(
+            var feature_group_c61658953bd12dcdfa0dd51bfe535de7 = L.featureGroup(
                 {
 }
             );
         
     
-            var circle_marker_842dbf925f7d131bffe81d52b232010a = L.circleMarker(
-                [40.57348, -74.11721],
-                {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3277a8", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
-        
-    
-            circle_marker_842dbf925f7d131bffe81d52b232010a.bindTooltip(
-                `<div>
-                     New Dorp
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var poly_line_97ff1ac42c45996132105806b6d65fb8 = L.polyline(
-                [[40.599329, -74.166465], [40.57348, -74.11721]],
-                {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#3277a8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
-        
-    
-            poly_line_97ff1ac42c45996132105806b6d65fb8.bindTooltip(
-                `<div>
-                     Direct distance rather than a walking route
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_aa00f7a6171b1bfa6b4c3e3570160c86 = L.circleMarker(
+            var circle_marker_472167421b83f08de4b156fe6351e154 = L.circleMarker(
                 [40.660476, -73.830301],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3277a8", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            circle_marker_aa00f7a6171b1bfa6b4c3e3570160c86.bindTooltip(
+            circle_marker_472167421b83f08de4b156fe6351e154.bindTooltip(
                 `<div>
                      Howard Beach-JFK Airport
                  </div>`,
@@ -397,13 +365,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_7401e7fddfbeac712a449a8db6a047f6 = L.polyline(
+            var poly_line_03200f914e2ed3bb989123670cd7b5e2 = L.polyline(
                 [[40.656864, -73.783385], [40.660476, -73.830301]],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#3277a8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            poly_line_7401e7fddfbeac712a449a8db6a047f6.bindTooltip(
+            poly_line_03200f914e2ed3bb989123670cd7b5e2.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -413,15 +381,15 @@ Source coordinates and areas remain unverified
             );
         
     
-            var circle_marker_85e33d7018751e0124c45f730dd6463d = L.circleMarker(
-                [40.833226, -73.860816],
+            var circle_marker_43234291c17e2d4076a21a913ed27ea7 = L.circleMarker(
+                [40.57348, -74.11721],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3277a8", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            circle_marker_85e33d7018751e0124c45f730dd6463d.bindTooltip(
+            circle_marker_43234291c17e2d4076a21a913ed27ea7.bindTooltip(
                 `<div>
-                     Parkchester
+                     New Dorp
                  </div>`,
                 {
   "sticky": true,
@@ -429,13 +397,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_cd448c97aa7b35af09dec6ac78731893 = L.polyline(
-                [[40.818134, -73.858713], [40.833226, -73.860816]],
+            var poly_line_8db2be2f1ba49e27cdf30829ee1faa26 = L.polyline(
+                [[40.599329, -74.166465], [40.57348, -74.11721]],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#3277a8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            poly_line_cd448c97aa7b35af09dec6ac78731893.bindTooltip(
+            poly_line_8db2be2f1ba49e27cdf30829ee1faa26.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -445,13 +413,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var circle_marker_0e66ede283e0a0d3564ad169d5a4ff4b = L.circleMarker(
+            var circle_marker_83732e407b3208a1aedd409f03cfcdfc = L.circleMarker(
                 [40.712646, -73.783817],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3277a8", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            circle_marker_0e66ede283e0a0d3564ad169d5a4ff4b.bindTooltip(
+            circle_marker_83732e407b3208a1aedd409f03cfcdfc.bindTooltip(
                 `<div>
                      Jamaica-179 St
                  </div>`,
@@ -461,13 +429,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_6be9ab45d4479f14b0d82baea0b7eab1 = L.polyline(
-                [[40.739773, -73.794806], [40.712646, -73.783817]],
+            var poly_line_89c9d9d6b22596f488628ce607daa1bd = L.polyline(
+                [[40.713969, -73.733316], [40.712646, -73.783817]],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#3277a8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            poly_line_6be9ab45d4479f14b0d82baea0b7eab1.bindTooltip(
+            poly_line_89c9d9d6b22596f488628ce607daa1bd.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -477,13 +445,45 @@ Source coordinates and areas remain unverified
             );
         
     
-            var circle_marker_e248f34e03c62f8f4d46d6b0fda96d6d = L.circleMarker(
-                [40.712646, -73.783817],
+            var circle_marker_19c4cec28c4975f45f5c764158cb248e = L.circleMarker(
+                [40.5993, -73.955929],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3277a8", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            circle_marker_e248f34e03c62f8f4d46d6b0fda96d6d.bindTooltip(
+            circle_marker_19c4cec28c4975f45f5c764158cb248e.bindTooltip(
+                `<div>
+                     Avenue U
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_94fbd6a7bfa07d905f6e70a2ae1182e5 = L.polyline(
+                [[40.607019, -73.910741], [40.5993, -73.955929]],
+                {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#3277a8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
+        
+    
+            poly_line_94fbd6a7bfa07d905f6e70a2ae1182e5.bindTooltip(
+                `<div>
+                     Direct distance rather than a walking route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_549fa7fd910d9d3ff63908e048fd923e = L.circleMarker(
+                [40.712646, -73.783817],
+                {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3277a8", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
+        
+    
+            circle_marker_549fa7fd910d9d3ff63908e048fd923e.bindTooltip(
                 `<div>
                      Jamaica-179 St
                  </div>`,
@@ -493,13 +493,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_0bb1d0d5af9c6af98ea314d71af0a440 = L.polyline(
+            var poly_line_40329011189ad149aac7a5c6e482b723 = L.polyline(
                 [[40.669742, -73.750838], [40.712646, -73.783817]],
                 {"bubblingMouseEvents": true, "color": "#3277a8", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#3277a8", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_e981c40d7040047102570783ff016004);
+            ).addTo(feature_group_c61658953bd12dcdfa0dd51bfe535de7);
         
     
-            poly_line_0bb1d0d5af9c6af98ea314d71af0a440.bindTooltip(
+            poly_line_40329011189ad149aac7a5c6e482b723.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -509,54 +509,22 @@ Source coordinates and areas remain unverified
             );
         
     
-            feature_group_e981c40d7040047102570783ff016004.addTo(map_7326ad81bb81810c17031d8b4da85164);
+            feature_group_c61658953bd12dcdfa0dd51bfe535de7.addTo(map_eab029cb9c5391e0e9fd6f27d84d7aff);
         
     
-            var feature_group_a69562ecc2053e14430e78cbf801b7e3 = L.featureGroup(
+            var feature_group_8270ebb72e7dd45820eb8c07e9c6188f = L.featureGroup(
                 {
 }
             );
         
     
-            var circle_marker_ff5c54419661600fe92bfcb86c5c7e34 = L.circleMarker(
-                [40.600694, -74.156961],
-                {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#39875c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
-        
-    
-            circle_marker_ff5c54419661600fe92bfcb86c5c7e34.bindTooltip(
-                `<div>
-                     Willowbrook Park
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var poly_line_8064aadf9221f73283bb9a34970eef72 = L.polyline(
-                [[40.599329, -74.166465], [40.600694, -74.156961]],
-                {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#39875c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
-        
-    
-            poly_line_8064aadf9221f73283bb9a34970eef72.bindTooltip(
-                `<div>
-                     Direct distance rather than a walking route
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-            var circle_marker_1286d115fe8fe410abf17b3a6c75c490 = L.circleMarker(
+            var circle_marker_71b4439e17537addd0781aecd75b5058 = L.circleMarker(
                 [40.666452, -73.789932],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#39875c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            circle_marker_1286d115fe8fe410abf17b3a6c75c490.bindTooltip(
+            circle_marker_71b4439e17537addd0781aecd75b5058.bindTooltip(
                 `<div>
                      Belt Parkway
                  </div>`,
@@ -566,13 +534,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_061049926717f5e8f3b6af5c405e0f77 = L.polyline(
+            var poly_line_86726247c0327ac2eeb05fd80de89739 = L.polyline(
                 [[40.656864, -73.783385], [40.666452, -73.789932]],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#39875c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            poly_line_061049926717f5e8f3b6af5c405e0f77.bindTooltip(
+            poly_line_86726247c0327ac2eeb05fd80de89739.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -582,15 +550,15 @@ Source coordinates and areas remain unverified
             );
         
     
-            var circle_marker_da946da91c2db90e7c2734b837b49c16 = L.circleMarker(
-                [40.813214, -73.852189],
+            var circle_marker_06ccf72b76f01bfd38a2413ec47a0564 = L.circleMarker(
+                [40.600694, -74.156961],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#39875c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            circle_marker_da946da91c2db90e7c2734b837b49c16.bindTooltip(
+            circle_marker_06ccf72b76f01bfd38a2413ec47a0564.bindTooltip(
                 `<div>
-                     Pugsley Creek Park
+                     Willowbrook Park
                  </div>`,
                 {
   "sticky": true,
@@ -598,13 +566,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_599528fb93b48c36bf6b539c7f7f7066 = L.polyline(
-                [[40.818134, -73.858713], [40.813214, -73.852189]],
+            var poly_line_45c490177d3458db4dd1cb532614ca0b = L.polyline(
+                [[40.599329, -74.166465], [40.600694, -74.156961]],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#39875c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            poly_line_599528fb93b48c36bf6b539c7f7f7066.bindTooltip(
+            poly_line_45c490177d3458db4dd1cb532614ca0b.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -614,15 +582,15 @@ Source coordinates and areas remain unverified
             );
         
     
-            var circle_marker_c181989f48dc139333616f077f02f14a = L.circleMarker(
-                [40.740728, -73.785405],
+            var circle_marker_1a1a32ee22b354357bcd85936b5c95e5 = L.circleMarker(
+                [40.699866, -73.758095],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#39875c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            circle_marker_c181989f48dc139333616f077f02f14a.bindTooltip(
+            circle_marker_1a1a32ee22b354357bcd85936b5c95e5.bindTooltip(
                 `<div>
-                     Fresh Meadows Park
+                     Daniel M. O&#x27;Connell Playground
                  </div>`,
                 {
   "sticky": true,
@@ -630,13 +598,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_8fd70b90d837eb0e9151efb42be3207b = L.polyline(
-                [[40.739773, -73.794806], [40.740728, -73.785405]],
+            var poly_line_b273899c19796b78c82fe75c42501c11 = L.polyline(
+                [[40.713969, -73.733316], [40.699866, -73.758095]],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#39875c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            poly_line_8fd70b90d837eb0e9151efb42be3207b.bindTooltip(
+            poly_line_b273899c19796b78c82fe75c42501c11.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -646,13 +614,45 @@ Source coordinates and areas remain unverified
             );
         
     
-            var circle_marker_fa100daa0d1fec0cb3880fa894747177 = L.circleMarker(
+            var circle_marker_4dd30a8f5793d8a726cf8503efded3de = L.circleMarker(
+                [40.612102, -73.911521],
+                {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#39875c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
+        
+    
+            circle_marker_4dd30a8f5793d8a726cf8503efded3de.bindTooltip(
+                `<div>
+                     Lindower Park
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_5299aa99d594dc0ffdbb3ff6cf0a1c0f = L.polyline(
+                [[40.607019, -73.910741], [40.612102, -73.911521]],
+                {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#39875c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
+        
+    
+            poly_line_5299aa99d594dc0ffdbb3ff6cf0a1c0f.bindTooltip(
+                `<div>
+                     Direct distance rather than a walking route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4b1b5ed9d12a901e56f0ab95c37f2170 = L.circleMarker(
                 [40.65954, -73.745642],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#39875c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            circle_marker_fa100daa0d1fec0cb3880fa894747177.bindTooltip(
+            circle_marker_4b1b5ed9d12a901e56f0ab95c37f2170.bindTooltip(
                 `<div>
                      Brookville Park
                  </div>`,
@@ -662,13 +662,13 @@ Source coordinates and areas remain unverified
             );
         
     
-            var poly_line_db5d4c1586ae8381e76154c7428177e7 = L.polyline(
+            var poly_line_b4740afe89a4fecb1a34f4760f1af7ad = L.polyline(
                 [[40.669742, -73.750838], [40.65954, -73.745642]],
                 {"bubblingMouseEvents": true, "color": "#39875c", "dashArray": "5 5", "dashOffset": null, "fill": false, "fillColor": "#39875c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
-            ).addTo(feature_group_a69562ecc2053e14430e78cbf801b7e3);
+            ).addTo(feature_group_8270ebb72e7dd45820eb8c07e9c6188f);
         
     
-            poly_line_db5d4c1586ae8381e76154c7428177e7.bindTooltip(
+            poly_line_b4740afe89a4fecb1a34f4760f1af7ad.bindTooltip(
                 `<div>
                      Direct distance rather than a walking route
                  </div>`,
@@ -678,33 +678,33 @@ Source coordinates and areas remain unverified
             );
         
     
-            feature_group_a69562ecc2053e14430e78cbf801b7e3.addTo(map_7326ad81bb81810c17031d8b4da85164);
+            feature_group_8270ebb72e7dd45820eb8c07e9c6188f.addTo(map_eab029cb9c5391e0e9fd6f27d84d7aff);
         
     
-            var layer_control_df1fd123109c442585cca10000ca3a67_layers = {
+            var layer_control_8d5dd01276afcf22aa645be922180773_layers = {
                 base_layers : {
-                    "USGS Topo" : tile_layer_beeda7d8ffe4fe7335014913fe7b6bd6,
+                    "USGS Topo" : tile_layer_82fbc5573729156b50b54326f16a7304,
                 },
                 overlays :  {
-                    "Top five area centres" : feature_group_27b9a1d67b5ce9dd499a06333c7a8e64,
-                    "Nearest subway and direct lines" : feature_group_e981c40d7040047102570783ff016004,
-                    "Nearest parks and direct lines" : feature_group_a69562ecc2053e14430e78cbf801b7e3,
+                    "Top five area centres" : feature_group_36ab930bc0bbc9688598fec061ae15ff,
+                    "Nearest subway and direct lines" : feature_group_c61658953bd12dcdfa0dd51bfe535de7,
+                    "Nearest parks and direct lines" : feature_group_8270ebb72e7dd45820eb8c07e9c6188f,
                 },
             };
-            let layer_control_df1fd123109c442585cca10000ca3a67 = L.control.layers(
-                layer_control_df1fd123109c442585cca10000ca3a67_layers.base_layers,
-                layer_control_df1fd123109c442585cca10000ca3a67_layers.overlays,
+            let layer_control_8d5dd01276afcf22aa645be922180773 = L.control.layers(
+                layer_control_8d5dd01276afcf22aa645be922180773_layers.base_layers,
+                layer_control_8d5dd01276afcf22aa645be922180773_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_7326ad81bb81810c17031d8b4da85164);
+            ).addTo(map_eab029cb9c5391e0e9fd6f27d84d7aff);
 
         
     
-            map_7326ad81bb81810c17031d8b4da85164.fitBounds(
-                [[40.57348, -74.166465], [40.833226, -73.745642]],
+            map_eab029cb9c5391e0e9fd6f27d84d7aff.fitBounds(
+                [[40.57348, -74.166465], [40.713969, -73.733316]],
                 {"padding": [50, 50]}
             );
         

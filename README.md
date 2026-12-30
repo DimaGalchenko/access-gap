@@ -135,7 +135,7 @@ No service or park type is silently removed
 
 output/distances.csv contains all 178 area centres and their nearest destinations
 Distances can be calculated even when population is missing
-Unknown population is excluded from the candidate pool
+Unknown population remains unscored
 
 These are preliminary centre-to-centre distances rather than walking routes or distances to entrances
 Water and roads and fences are not modelled
@@ -145,31 +145,26 @@ They can change the nearest destination and prevent interpreting these results a
 
 [Assignment brief](https://docs.google.com/document/d/e/2PACX-1vSofTx5O1HREvAcIKXNUlv8l1aOObEMJjFtb8FsD88FsweliFWixW4VgRAwqdVoUA/pub)
 
-1. Divide each distance by its maximum across all location-ready areas
-2. Remoteness is the minimum of the two scaled distances with equal weights 1 to 1
-3. Keep 20 areas with the highest remoteness among those with known positive population
-4. Select the five largest populations from that candidate pool
+Divide each distance and population by the maximum of its column
+Remoteness is the minimum of the two scaled distances
+Index = remoteness * scaled population
+Select the five largest index values directly without a preliminary candidate filter
 
-The minimum requires both scaled distances to be high
-A large value for one distance cannot compensate for a small other distance
-This is relative remoteness within these data rather than an official distance threshold
+Both distances have equal weights 1 to 1 in PARAMS because neither service has a stated priority
+Remoteness and population both have exponent 1 so doubling either doubles the index with fixed scaling
+No root is needed and a root would not change the ranking
+The minimum prevents one large distance from compensating for a small other distance
+Population can still compensate for lower remoteness
+The index is a comparative priority score rather than a guarantee that both services are far away
+
 Max normalization is affected by outliers and the existing data limitations remain
-
-The assignment requires one number combining both distances and population
-Our index is normalized population inside the remote candidate pool and zero outside
-Unknown population remains unscored and zero population is excluded from selection
-Population cannot move an area into the candidate pool
-Distances have equal weights because neither service has a stated priority
-Population determines priority only after the distance filter rather than through an additive weight
-
-Candidate count 20 is an explicit choice tested against 10 and 30
-A change in pool size can abruptly include or exclude an area
-Distance ties are resolved by ZIP label in ascending order
-Population ties are resolved by higher remoteness then ZIP label
-All selection calculations use pandas and NumPy without row loops
+Unknown population remains unscored and zero population gives zero
+Only positive scores enter the top five
+Score ties are resolved by higher remoteness then ZIP label in ascending order
+All calculations use pandas and NumPy without row loops
 
 output/scores.csv contains all areas and output/top_five.csv contains the selected five
-Five test groups cover cleaning and distances and the two stage index
+Five test groups cover cleaning and distances and the index
 
 ## EDA
 
@@ -196,15 +191,13 @@ Source coordinate and park area limitations apply to both charts
 
 ## Sensitivity
 
-Candidate pools of 10 and 20 and 30 use the same park minimum and distance weights
-Park minimums of 1 and 5 and 10 acres use the baseline pool size of 20
-Nearest park distances and the candidate pool are recalculated for each park scenario
-The park scenarios meet the explicit requirement to vary weights or minimum park area
-Pool size scenarios provide an additional check of our selection rule
+Park minimums of 1 and 5 and 10 acres use the same formula and distance weights
+Nearest park distances and their normalization are recalculated for each scenario
+These scenarios meet the requirement to vary weights or minimum park area
 
 Compare top five membership and order rather than absolute index values
 Scenario loops do not loop over data rows
-Results are in output/sensitivity_candidates.csv and output/sensitivity_parks.csv
+Results are in output/sensitivity_parks.csv
 These checks assess parameter sensitivity rather than verify the underlying data
 
 ## Interactive map
@@ -213,8 +206,8 @@ Open output/top_five_map.html in a browser or run the notebook to view the embed
 GitHub displays HTML source so download the file before opening it locally
 Internet access is needed for tiles and JavaScript assets
 
-Numbered red markers show area centres in final population order
-Popups show population and index and remoteness rank and both destination distances
+Numbered red markers show area centres in final index order
+Popups show population and index and normalized factors and both destination distances
 Blue markers show nearest stations and green markers show nearest eligible parks
 Layer controls toggle the centres and each destination group with its direct lines
 Dashed connections are not walking routes and points are not boundaries or entrances
@@ -228,22 +221,15 @@ The five entry loop renders map elements without calculating distances or rankin
 
 ## Current result
 
-The five largest populations within the 20 most remote eligible areas are below
-
-| ZIP | Population | Subway km | Park km | Remoteness rank |
+| ZIP | Population | Subway km | Park km | Index |
 | --- | ---: | ---: | ---: | ---: |
-| 10314 | 90761 | 5.06 | 0.82 | 14 |
-| 11434 | 65989 | 3.98 | 1.20 | 6 |
-| 10473 | 59609 | 1.69 | 0.78 | 18 |
-| 11365 | 44983 | 3.16 | 0.80 | 17 |
-| 11413 | 42443 | 5.52 | 1.22 | 4 |
+| 11434 | 65989 | 3.98 | 1.20 | 0.195456 |
+| 10314 | 90761 | 5.06 | 0.82 | 0.182842 |
+| 11429 | 31780 | 4.26 | 2.61 | 0.155488 |
+| 11234 | 95666 | 3.91 | 0.57 | 0.134290 |
+| 11413 | 42443 | 5.52 | 1.22 | 0.127332 |
 
-All five pass the distance filter and have the largest populations within it
-Their combined population is 303785 rather than a verified count of underserved residents
-The baseline candidate pool has distances of at least 1.63 km to subway and 0.75 km to parks
-These observed lower bounds are consequences of the ranking and not official access standards
-
-A pool of 10 retains two baseline areas and a pool of 30 retains three
-The selected population totals are 222330 and 340299 respectively
-A 1 acre park minimum retains three baseline areas while 10 acres preserves all five in order
-The final selection depends on the candidate count and should not be presented as uniquely correct
+These are the five highest combined scores rather than a list meeting fixed distance thresholds
+Area 11234 returns because its large population offsets its smaller park distance
+The 1 acre park minimum retains three baseline areas and the 10 acre minimum retains four
+The results are sensitive to park eligibility and to the documented source data problems
