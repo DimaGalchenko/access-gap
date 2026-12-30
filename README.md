@@ -6,9 +6,9 @@ Individual project for Python Programming for AI tasks at SET University
 
 ## Current stage
 
-Data cleaning and nearest facility distances and access gap index
+Data cleaning and nearest facility distances and access gap index and EDA
 The notebook includes saved outputs and five tests
-EDA and mapping and sensitivity analysis will be added next
+Mapping and sensitivity analysis will be added next
 
 ## Run
 
@@ -16,7 +16,7 @@ EDA and mapping and sensitivity analysis will be added next
 
 Choose Runtime > Run all
 The first cell installs ipytest
-Pandas and NumPy are included in Colab
+Pandas and NumPy and Matplotlib are included in Colab
 Data is downloaded directly from the course URLs
 
 ## Plan
@@ -170,3 +170,21 @@ Population is an area total rather than a count of people at the centre
 The existing coordinate and park area limitations also apply to this index
 output/scores.csv keeps all areas including unscored ones
 Five test groups cover cleaning and distances and index behavior
+
+## EDA
+
+Two charts explore the current ranking using areas with known positive population
+
+- output/distance_scatter.png compares both distances with bubble area proportional to population
+- output/top_five_factors.png compares the normalized inputs for the five highest scores
+
+The notebook reports distance correlation and the number of areas above both sample medians
+Medians describe this sample and are not access thresholds
+The second chart preserves index order and shows factors rather than additive contributions
+Population totals are not estimates of residents without access
+All plots use the supplied area centres and retain the documented data limitations
+
+The observed distance correlation is 0.18 and 48 of 173 populated areas exceed both medians
+Area 11234 ranks fifth with 95666 residents and distances of 3.91 km to subway and 0.57 km to park
+This illustrates compensation between factors even with a geometric mean
+The current top five are preliminary until sensitivity analysis is completed
