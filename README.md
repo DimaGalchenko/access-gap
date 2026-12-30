@@ -8,14 +8,14 @@ Individual project for Python Programming for AI tasks at SET University
 
 Data cleaning and nearest facility distances and access gap index and EDA
 The notebook includes saved outputs and five tests
-Sensitivity analysis is included and mapping will be added next
+Sensitivity analysis and an interactive top five map are included
 
 ## Run
 
 [Open in Colab](https://colab.research.google.com/github/DimaGalchenko/access-gap/blob/main/access_gap.ipynb)
 
 Choose Runtime > Run all
-The first cell installs ipytest
+The first cell installs ipytest and Folium
 Pandas and NumPy and Matplotlib are included in Colab
 Data is downloaded directly from the course URLs
 
@@ -213,3 +213,21 @@ Doubling either other weight retains four
 The 1 acre minimum retains four and the 10 acre minimum preserves all five in the same order
 Areas 11434 and 11413 appear in every tested top five
 These results suggest partial stability rather than one uniquely correct top five
+
+## Interactive map
+
+Open output/top_five_map.html in a browser or run the notebook to view the embedded map
+GitHub shows the HTML source rather than an interactive map so download it to open locally
+Internet access is needed for map tiles and JavaScript assets
+
+Numbered red markers show the supplied centres of the baseline top five areas
+Popups show population and index and nearest destinations and the three selection factors
+Blue markers show nearest subway stations and green markers show nearest eligible parks
+Layer controls toggle the centres and each destination group with its direct lines
+Dashed connections are not walking routes and points are not boundaries or entrances
+Marker size does not represent park size or population
+
+Only course data enters the analysis and OpenStreetMap provides visual background tiles
+No external boundaries or replacement coordinates are added
+The five entry loop only renders map elements and does not calculate distances or rankings
+[Folium documentation](https://python-visualization.github.io/folium/v0.20.0/)
