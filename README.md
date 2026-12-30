@@ -6,8 +6,17 @@ Individual project for Python Programming for AI tasks at SET University
 
 ## Current stage
 
-Project setup
-The notebook and results will be added as each stage is reviewed
+Data loading and initial inspection
+The notebook includes saved outputs
+Cleaning and analysis will be added in the next stages
+
+## Run
+
+[Open in Colab](https://colab.research.google.com/github/DimaGalchenko/access-gap/blob/main/access_gap.ipynb)
+
+Choose Runtime > Run all
+This stage uses pandas which is included in Colab
+Data is downloaded directly from the course URLs
 
 ## Plan
 
