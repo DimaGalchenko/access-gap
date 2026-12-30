@@ -15,7 +15,7 @@ Scoring and analysis will be added next
 [Open in Colab](https://colab.research.google.com/github/DimaGalchenko/access-gap/blob/main/access_gap.ipynb)
 
 Choose Runtime > Run all
-The first cell installs ipytest
+The first cell installs ipytest and scikit-learn and scikit-learn and scikit-learn
 Pandas and NumPy are included in Colab
 Data is downloaded directly from the course URLs
 
@@ -119,9 +119,10 @@ All supplied inspection dates parse successfully
 
 ## Distances
 
-The Haversine formula calculates great circle distance in kilometres
+scikit-learn haversine_distances calculates great circle distance
 It uses latitude and longitude and the mean Earth radius of 6371.0088 km
-Coordinates are converted from degrees to radians for NumPy trigonometric functions
+Inputs are converted to radians and the result is multiplied by Earth radius to get kilometres
+[Library documentation](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.haversine_distances.html)
 
 A NumPy matrix contains one row per area and one column per destination
 The minimum along each row is the nearest distance
