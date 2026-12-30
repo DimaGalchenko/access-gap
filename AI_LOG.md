@@ -18,11 +18,9 @@ I reviewed the approach step by step and requested changes
 
 ## Where AI was wrong
 
-Codex introduced unsupported geographic bounds and an area limit
-I asked to remove them
-
-It pushed a library change before a successful run
-We restored our distance function and ran the notebook and tests
-
-The first map background returned 403
-Codex replaced it with USGS tiles
+- Formula selection needed several revisions before we agreed on the final index
+- One EDA question followed the assignment example too closely so we replaced it
+- Data cleaning used external data and unsupported limits that I asked to remove
+- The notebook had too much repeated code and output so we simplified it
+- A library change was pushed before a successful run so we reverted it and checked the notebook
+- The map background returned 403 so we switched to USGS tiles
