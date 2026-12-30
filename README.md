@@ -173,13 +173,26 @@ Five test groups cover cleaning and distances and the two stage index
 
 ## EDA
 
-- output/distance_scatter.png compares both distances with bubble area proportional to population
-- output/top_five_factors.png compares the distance factors and population of selected areas
+1. Do long subway and park distances occur together?
+   output/distance_scatter.png plots both distances with bubble area proportional to population
+   Distance correlation is 0.18 and 48 of 173 populated areas exceed both sample medians
+   The association is weak and the medians are descriptive rather than access standards
 
-Distance correlation is 0.18 and 48 of 173 populated areas exceed both sample medians
-The medians describe the sample rather than define poor access
-The second chart is in final population order and does not show additive contributions
-Population totals are not estimates of residents without access
+2. How much population is in areas whose centres are over 1 km from services?
+   output/population_by_access.png compares four nonoverlapping groups
+   Groups describe neither service or subway only or park only or both beyond the threshold
+   20 areas with 779484 residents have centres beyond 1 km from both services
+   This represents 9.4 percent of the included population
+   Subway totals are 1934505 residents across 53 areas and park totals are 2295852 across 44 areas
+   Counts and population totals are saved in output/eda_population_groups.csv
+
+Both questions use all 173 areas with known positive population rather than just the selected five
+Four areas with unknown population and one zero population area are excluded
+Park distances use the baseline minimum of 5 acres
+The exploratory 1 km threshold is in PARAMS and does not alter selection or cleaning
+The subway and park totals overlap so they must not be added together
+Area totals are not counts of residents whose actual homes lie beyond the threshold
+Source coordinate and park area limitations apply to both charts
 
 ## Sensitivity
 
