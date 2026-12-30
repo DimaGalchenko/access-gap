@@ -6,7 +6,7 @@ Individual project for Python Programming for AI tasks at SET University
 
 ## Current stage
 
-Data loading and park and subway cleaning
+Data loading and park and subway and population cleaning
 The notebook includes saved outputs and four tests
 Other datasets and analysis will be added next
 
@@ -81,3 +81,19 @@ These checks do not prove a stop is in NYC
 Reversed coordinates can still pass both ranges and are not automatically swapped
 No geographic repair or service selection is made during cleaning
 The loop in clean_subway_text visits columns rather than rows
+
+## Population cleaning
+
+- Trim outer spaces in ZIP and borough labels without replacing codes or names
+- Parse nonnegative whole numbers and correctly grouped thousands such as 23,072
+- Leave missing or unparseable population as missing rather than zero
+- Treat negative or fractional counts as missing
+- Keep zero population as a valid count
+- Remove only fully duplicate records
+- Use the same numeric and global coordinate range checks
+
+All 178 rows remain after these checks
+Four areas have unknown population and one has zero population
+Area 99999 is not removed based on its code alone
+Unknown population will need explicit handling when scoring areas
+No population values are estimated or recovered
