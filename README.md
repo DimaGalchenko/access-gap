@@ -6,9 +6,9 @@ Individual project for Python Programming for AI tasks at SET University
 
 ## Current stage
 
-Data loading and park and subway and population cleaning
+Data loading and basic cleaning of all four files
 The notebook includes saved outputs and four tests
-Other datasets and analysis will be added next
+Distances and analysis will be added next
 
 ## Run
 
@@ -97,3 +97,22 @@ Four areas have unknown population and one has zero population
 Area 99999 is not removed based on its code alone
 Unknown population will need explicit handling when scoring areas
 No population values are estimated or recovered
+
+## Restaurant cleaning
+
+- Trim outer spaces in text fields and keep missing values missing
+- Keep borough spellings and cuisine and status values unchanged
+- Keep building and ZIP values as text
+- Remove only fully duplicate records rather than merging businesses by name or ID
+- Parse coordinates and apply the global latitude and longitude ranges
+- Parse inspection dates in YYYY-MM-DD format and mark unparseable dates as NaT
+
+Closed establishments are retained
+The date 1900-01-01 is not replaced because its meaning is not documented in the supplied files
+Zero coordinates and coordinates outside NYC can pass the global ranges and are not changed
+These are basic validity checks rather than verified geographic corrections
+Restaurants are not a criterion in the planned subway and park access score
+
+The current run keeps 31081 of 31506 restaurant records
+425 records have missing coordinates and are excluded from the location-ready table
+All supplied inspection dates parse successfully
