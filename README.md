@@ -6,9 +6,9 @@ Individual project for Python Programming for AI tasks at SET University
 
 ## Current stage
 
-Data loading and basic cleaning of all four files
+Data loading and basic cleaning and nearest facility distances
 The notebook includes saved outputs and four tests
-Distances and analysis will be added next
+Scoring and analysis will be added next
 
 ## Run
 
@@ -116,3 +116,31 @@ Restaurants are not a criterion in the planned subway and park access score
 The current run keeps 31081 of 31506 restaurant records
 425 records have missing coordinates and are excluded from the location-ready table
 All supplied inspection dates parse successfully
+
+## Distances
+
+The Haversine formula calculates great circle distance in kilometres
+It uses latitude and longitude and the mean Earth radius of 6371.0088 km
+Coordinates are converted from degrees to radians for NumPy trigonometric functions
+
+A NumPy matrix contains one row per area and one column per destination
+The minimum along each row is the nearest distance
+argmin gives the matching destination position so its name and ID can be shown
+There are no Python loops over area rows
+
+The park minimum is PARAMS["min_park_acres"] = 5
+The assignment explicitly asks us to choose this minimum
+It is an analysis parameter rather than a data correction and will be varied in sensitivity analysis
+All supplied park types that meet the area rule are included at this stage
+All supplied station services including SIR are included
+No service or park type is silently removed
+
+output/distances.csv contains all 178 area centres and their nearest destinations
+Distances can be calculated even when population is missing
+Unknown population still needs separate treatment before scoring
+
+These are preliminary centre-to-centre distances rather than walking routes or distances to entrances
+Water and roads and fences are not modelled
+Incorrect coordinates that pass global ranges and unverified areas remain in the supplied data
+They can change the nearest destination and prevent interpreting these results as verified access
+Four test groups now cover text and numeric cleaning and coordinates and known distances
