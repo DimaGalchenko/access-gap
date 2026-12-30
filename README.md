@@ -7,7 +7,7 @@ Individual project for Python Programming for AI tasks at SET University
 ## Current stage
 
 Data loading and park cleaning
-The notebook includes saved outputs and five tests
+The notebook includes saved outputs and four tests
 Other datasets and analysis will be added next
 
 ## Run
@@ -46,7 +46,8 @@ The implementation will be reviewed step by step and AI assistance will be docum
 ## Park cleaning
 
 The original parks table is kept unchanged
-The clean_parks function returns cleaned rows and a report and area changes and excluded rows
+Three small functions clean names and fix areas and keep usable locations
+The Clean parks cell calls them in order
 
 - Remove exact duplicate rows
 - Recover missing boroughs from park ID prefixes
@@ -65,7 +66,7 @@ https://data.cityofnewyork.us/resource/enfh-gkve.json?$select=gispropnum,acres&$
 
 The reference is live so future runs can produce different counts
 
-Five tests check area units and duplicates and borough recovery and missing areas and invalid coordinates
+Four tests check names and area units and missing areas and invalid coordinates
 
 Current run removed 61 duplicate rows and recovered 41 borough labels
 It corrected 61 area unit errors and filled 20 missing areas from the official reference
