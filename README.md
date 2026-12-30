@@ -6,9 +6,9 @@ Individual project for Python Programming for AI tasks at SET University
 
 ## Current stage
 
-Data loading and basic cleaning and nearest facility distances
-The notebook includes saved outputs and four tests
-Scoring and analysis will be added next
+Data cleaning and nearest facility distances and access gap index
+The notebook includes saved outputs and five tests
+EDA and mapping and sensitivity analysis will be added next
 
 ## Run
 
@@ -144,3 +144,29 @@ Water and roads and fences are not modelled
 Incorrect coordinates that pass global ranges and unverified areas remain in the supplied data
 They can change the nearest destination and prevent interpreting these results as verified access
 Four test groups now cover text and numeric cleaning and coordinates and known distances
+
+## Access gap index
+
+Each distance and population is divided by its maximum across the supplied areas
+The index is the weighted geometric mean of these three normalized factors
+Equal weights in PARAMS give the cube root of their product
+Weights are relative and are divided by their sum
+
+A higher index means a stronger combination of large distances and high population
+The geometric mean reduces compensation between factors compared with an arithmetic mean
+It still allows tradeoffs and does not guarantee both distances exceed any threshold
+Equal weights are an analytical choice because the assignment gives no priority
+Changing weights and the park minimum will be checked later
+
+Unknown population produces no index and zero population produces zero
+Only populated areas with a complete score enter the ranking
+A factor whose maximum is zero stays zero during normalization
+No missing population is estimated
+
+Max scaling changes units without shifting the smallest value to zero
+For fixed weights it does not change the ranking compared with the raw product
+Scores are relative to this dataset and are not percentages of underserved residents
+Population is an area total rather than a count of people at the centre
+The existing coordinate and park area limitations also apply to this index
+output/scores.csv keeps all areas including unscored ones
+Five test groups cover cleaning and distances and index behavior
