@@ -40,8 +40,8 @@ Data is downloaded directly from the course URLs
 
 ## AI assistance
 
-Codex helped prepare a draft solution
-The implementation will be reviewed step by step and AI assistance will be documented in AI_LOG.md
+Codex helped implement the project through step by step review
+See [AI_LOG.md](AI_LOG.md) for prompts and corrections
 
 ## Park cleaning
 
