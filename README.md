@@ -78,7 +78,7 @@ All coordinates pass the global range checks so all 496 rows remain
 These checks do not prove a stop is in NYC
 Reversed coordinates can still pass both ranges and are not automatically swapped
 No geographic repair or service selection is made during cleaning
-The loop in clean_subway_text visits columns rather than rows
+The shared clean_text function visits explicit columns rather than rows
 
 ## Population cleaning
 
@@ -233,3 +233,11 @@ These are the five highest combined scores rather than a list meeting fixed dist
 Area 11234 returns because its large population offsets its smaller park distance
 The 1 acre park minimum retains three baseline areas and the 10 acre minimum retains four
 The results are sensitive to park eligibility and to the documented source data problems
+
+## Notebook layout
+
+Eight sections follow the workflow from loading through tests
+Small functions sit beside the step that uses them
+One cleaning summary replaces repeated head tables and missing-value dumps
+The current index formula is visible directly inside score_areas
+Detailed cleaning decisions and limitations are kept in this README
